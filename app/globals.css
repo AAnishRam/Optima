@@ -1,0 +1,360 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 222.2 84% 4.9%;
+    --card: 0 0% 100%;
+    --card-foreground: 222.2 84% 4.9%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 222.2 84% 4.9%;
+    --primary: 222.2 47.4% 11.2%;
+    --primary-foreground: 210 40% 98%;
+    --secondary: 210 40% 96%;
+    --secondary-foreground: 222.2 47.4% 11.2%;
+    --muted: 210 40% 96%;
+    --muted-foreground: 215.4 16.3% 46.9%;
+    --accent: 210 40% 96%;
+    --accent-foreground: 222.2 47.4% 11.2%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 214.3 31.8% 91.4%;
+    --input: 214.3 31.8% 91.4%;
+    --ring: 222.2 84% 4.9%;
+    --radius: 0.5rem;
+    --chart-1: 12 76% 61%;
+    --chart-2: 173 58% 39%;
+    --chart-3: 197 37% 24%;
+    --chart-4: 43 74% 66%;
+    --chart-5: 27 87% 67%;
+  }
+
+  .dark {
+    --background: 222.2 84% 4.9%;
+    --foreground: 210 40% 98%;
+    --card: 222.2 84% 4.9%;
+    --card-foreground: 210 40% 98%;
+    --popover: 222.2 84% 4.9%;
+    --popover-foreground: 210 40% 98%;
+    --primary: 210 40% 98%;
+    --primary-foreground: 222.2 47.4% 11.2%;
+    --secondary: 217.2 32.6% 17.5%;
+    --secondary-foreground: 210 40% 98%;
+    --muted: 217.2 32.6% 17.5%;
+    --muted-foreground: 215 20.2% 65.1%;
+    --accent: 217.2 32.6% 17.5%;
+    --accent-foreground: 210 40% 98%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 217.2 32.6% 17.5%;
+    --input: 217.2 32.6% 17.5%;
+    --ring: 212.7 26.8% 83.9%;
+    --chart-1: 220 70% 50%;
+    --chart-2: 160 60% 45%;
+    --chart-3: 30 80% 55%;
+    --chart-4: 280 65% 60%;
+    --chart-5: 340 75% 55%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+/* Custom Optima Color Palette */
+@layer utilities {
+  .bg-optima-dark {
+    background-color: #222831;
+  }
+  .bg-optima-gray {
+    background-color: #393e46;
+  }
+  .bg-optima-sage {
+    background-color: #948979;
+  }
+  .bg-optima-cream {
+    background-color: #dfd0b8;
+  }
+
+  .text-optima-dark {
+    color: #222831;
+  }
+  .text-optima-gray {
+    color: #393e46;
+  }
+  .text-optima-sage {
+    color: #948979;
+  }
+  .text-optima-cream {
+    color: #dfd0b8;
+  }
+
+  .border-optima-dark {
+    border-color: #222831;
+  }
+  .border-optima-gray {
+    border-color: #393e46;
+  }
+  .border-optima-sage {
+    border-color: #948979;
+  }
+  .border-optima-cream {
+    border-color: #dfd0b8;
+  }
+
+  .from-optima-dark {
+    --tw-gradient-from: #222831 var(--tw-gradient-from-position);
+  }
+  .from-optima-gray {
+    --tw-gradient-from: #393e46 var(--tw-gradient-from-position);
+  }
+  .from-optima-sage {
+    --tw-gradient-from: #948979 var(--tw-gradient-from-position);
+  }
+  .from-optima-cream {
+    --tw-gradient-from: #dfd0b8 var(--tw-gradient-from-position);
+  }
+
+  .to-optima-dark {
+    --tw-gradient-to: #222831 var(--tw-gradient-to-position);
+  }
+  .to-optima-gray {
+    --tw-gradient-to: #393e46 var(--tw-gradient-to-position);
+  }
+  .to-optima-sage {
+    --tw-gradient-to: #948979 var(--tw-gradient-to-position);
+  }
+  .to-optima-cream {
+    --tw-gradient-to: #dfd0b8 var(--tw-gradient-to-position);
+  }
+
+  .via-optima-dark {
+    --tw-gradient-via: #222831 var(--tw-gradient-via-position);
+  }
+  .via-optima-gray {
+    --tw-gradient-via: #393e46 var(--tw-gradient-via-position);
+  }
+  .via-optima-sage {
+    --tw-gradient-via: #948979 var(--tw-gradient-via-position);
+  }
+  .via-optima-cream {
+    --tw-gradient-via: #dfd0b8 var(--tw-gradient-via-position);
+  }
+
+  .animate-in {
+    animation-fill-mode: both;
+  }
+
+  .fade-in {
+    animation: fade-in 0.5s ease-out;
+  }
+
+  .slide-in-from-bottom-2 {
+    animation: slide-in-from-bottom-2 0.5s ease-out;
+  }
+
+  .slide-in-from-bottom-4 {
+    animation: slide-in-from-bottom-4 0.5s ease-out;
+  }
+
+  .slide-in-from-bottom-6 {
+    animation: slide-in-from-bottom-6 0.5s ease-out;
+  }
+
+  .slide-in-from-bottom-8 {
+    animation: slide-in-from-bottom-8 0.5s ease-out;
+  }
+
+  .slide-in-from-left {
+    animation: slide-in-from-left 0.5s ease-out;
+  }
+
+  .slide-in-from-right {
+    animation: slide-in-from-right 0.5s ease-out;
+  }
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slide-in-from-bottom-2 {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slide-in-from-bottom-4 {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slide-in-from-bottom-6 {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slide-in-from-bottom-8 {
+  from {
+    opacity: 0;
+    transform: translateY(32px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slide-in-from-left {
+  from {
+    opacity: 0;
+    transform: translateX(-24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes slide-in-from-right {
+  from {
+    opacity: 0;
+    transform: translateX(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* Custom scrollbar with optima colors */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #393e46;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #948979;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #dfd0b8;
+}
+
+/* Glass morphism effects */
+.backdrop-blur-glass {
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+}
+
+/* Gradient text effect */
+.text-optima-gradient {
+  background: linear-gradient(135deg, #948979 0%, #dfd0b8 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Floating animation for background elements */
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-20px);
+  }
+}
+
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}
+
+/* Subtle pulse for online indicators */
+@keyframes optima-pulse {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
+
+.animate-optima-pulse {
+  animation: optima-pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+/* Enhanced shadow effects for dark theme */
+.shadow-optima {
+  box-shadow: 0 10px 25px -5px rgba(148, 137, 121, 0.2), 0 4px 6px -2px rgba(148, 137, 121, 0.1);
+}
+
+.shadow-optima-lg {
+  box-shadow: 0 20px 25px -5px rgba(148, 137, 121, 0.3), 0 10px 10px -5px rgba(148, 137, 121, 0.1);
+}
+
+/* Hover glow effects for dark theme */
+.hover-glow:hover {
+  box-shadow: 0 0 20px rgba(148, 137, 121, 0.4);
+  transition: box-shadow 0.3s ease-in-out;
+}
+
+/* Dark theme text selection */
+::selection {
+  background-color: rgba(148, 137, 121, 0.3);
+  color: #dfd0b8;
+}
+
+/* Enhanced focus states for dark theme */
+.focus-visible\:ring-optima-sage:focus-visible {
+  --tw-ring-color: rgba(148, 137, 121, 0.5);
+}
+
+/* Subtle border animations */
+@keyframes border-glow {
+  0%,
+  100% {
+    border-color: rgba(148, 137, 121, 0.3);
+  }
+  50% {
+    border-color: rgba(223, 208, 184, 0.5);
+  }
+}
+
+.animate-border-glow {
+  animation: border-glow 3s ease-in-out infinite;
+}
